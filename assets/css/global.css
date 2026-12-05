@@ -90,3 +90,41 @@ div.lazy {
     font-family: Courier, monospace;
 }
 
+/* Education / Experience card */
+.org-block {
+    margin: 0.25rem 0.5rem;
+}
+
+/* Two blocks in the same column (Education, then Awards) */
+.org-block + .org-block {
+    margin-top: 1.75rem;
+}
+
+/* The second column sits below the first one on narrow screens... */
+.org-col + .org-col {
+    margin-top: 0.5rem;
+}
+
+/* ...and beside it, behind a thin rule, from 992px up */
+@media (min-width: 992px) {
+    .org-col + .org-col {
+        margin-top: 0;
+        border-left: 1px solid #dee2e6;
+    }
+}
+
+.org-item + .org-item {
+    margin-top: 0.5rem;
+}
+
+.org-logo {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    object-fit: contain;
+    margin: 0.2rem 0.4rem 0 0;
+}
+
+.org-service + .org-service {
+    margin-top: 0.15rem;
+}

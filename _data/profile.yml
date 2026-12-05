@@ -52,6 +52,16 @@ education:
   date: 2016 - 2020
 
 experience:
+- name: Ant Group
+  logo: /assets/images/badges/AntGroup_logo.jpg
+  dept: Ant Health Lab
+  position: Research Collaboration
+  date: Oct. 2025 - present
+- name: Stanford University
+  logo: /assets/images/badges/Stanford_logo.png
+  dept: School of Medicine
+  position: Visiting
+  date: Nov. 2025 - Feb. 2026
 - name: Westlake University
   logo: /assets/images/badges/Westlake_logo.png
   position: Research Assistant
@@ -64,6 +74,11 @@ experience:
   logo: /assets/images/badges/SYSU_3rd_logo.png
   position: Research Collaborator, Department of Pathology
   date: 2022 - 2023
+
+# Shown under Education as "Academic Service"
+services:
+- role: Conference Reviewer
+  venues: MICCAI, AAAI, CVPR
 
 # awards:
 # - name: Award Name 2

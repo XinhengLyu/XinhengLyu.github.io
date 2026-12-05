@@ -1,0 +1,15 @@
+{% assign item = include.item %}
+<li class="org-item media">
+    {% if item.logo %}
+    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="org-logo">
+    {% else %}
+    <div class="org-logo"></div>
+    {% endif %}
+    <div class="media-body">
+        <div>{{ item.name }}</div>
+        <div class="small text-muted d-flex flex-wrap">
+            <div class="mr-3">{{ item.position }}{% if item.dept %} · {{ item.dept }}{% endif %}</div>
+            <div class="ml-auto no-break"><em>{{ item.date }}</em></div>
+        </div>
+    </div>
+</li>

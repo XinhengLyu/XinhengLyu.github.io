@@ -1,59 +1,40 @@
+{% comment %}
+  Education (then Academic Service and Awards, if any) on the left, Experience on the right, with a thin rule in between.
+  Below 992px the two columns stack. The .org-* rules are in assets/css/global.css.
+{% endcomment %}
 <div class="row mt-3">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body p-4">
-                <div class="row" data-masonry='{"percentPosition": true }'>
-                    {% if site.data.profile.education %}
-                    <div class="col-md-6">
-                        <div class="mx-2 my-1">
-                            <h6>Education</h6>
-                            <ul class="list-unstyled mb-1">
+                <div class="row">
+                    {% if site.data.profile.education or site.data.profile.services or site.data.profile.awards %}
+                    <div class="col-lg-6 org-col">
+                        {% if site.data.profile.education %}
+                        <div class="org-block">
+                            <h6><i class="fas fa-graduation-cap"></i> Education</h6>
+                            <ul class="list-unstyled mb-0">
                                 {% for item in site.data.profile.education %}
-                                <li class="media mb-1">
-                                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">
-                                    <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
-                                        </div>
-                                    </div>
-                                </li>
+                                {% include widgets/org_item.html item=item %}
                                 {% endfor %}
                             </ul>
                         </div>
-                    </div>
-                    {% endif %}
+                        {% endif %}
 
-                    {% if site.data.profile.experience %}
-                    <div class="col-md-6">
-                        <div class="mx-2 my-1">
-                            <h6>Experience</h6>
-                            <ul class="list-unstyled mb-1">
-                                {% for item in site.data.profile.experience %}
-                                <li class="media mb-1">
-                                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">
-                                    <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
-                                        </div>
-                                    </div>
-                                </li>
+                        {% if site.data.profile.services %}
+                        <div class="org-block">
+                            <h6><i class="fas fa-book-open-reader"></i> Academic Service</h6>
+                            <ul class="list-unstyled mb-0">
+                                {% for item in site.data.profile.services %}
+                                <li class="org-service small"><span>{{ item.role }}:</span> <span class="text-muted">{{ item.venues }}</span></li>
                                 {% endfor %}
                             </ul>
                         </div>
-                    </div>
-                    {% endif %}
+                        {% endif %}
 
-                    {% if site.data.profile.awards %}
-                    <div class="col-md-6">
-                        <div class="mx-2 my-1">
-                            <h6>Honors & Awards</h6>
-                            <ul class="list small pl-3 mb-1">
+                        {% if site.data.profile.awards %}
+                        <div class="org-block">
+                            <h6><i class="fas fa-award"></i> Honors & Awards</h6>
+                            <ul class="list small pl-3 mb-0">
                                 {% for item in site.data.profile.awards %}
                                 <li>
                                     <div class="d-flex">
@@ -64,11 +45,23 @@
                                 {% endfor %}
                             </ul>
                         </div>
+                        {% endif %}
                     </div>
                     {% endif %}
 
+                    {% if site.data.profile.experience %}
+                    <div class="col-lg-6 org-col">
+                        <div class="org-block">
+                            <h6><i class="fas fa-briefcase"></i> Experience</h6>
+                            <ul class="list-unstyled mb-0">
+                                {% for item in site.data.profile.experience %}
+                                {% include widgets/org_item.html item=item %}
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                    {% endif %}
                 </div>
-
             </div>
         </div>
     </div>
