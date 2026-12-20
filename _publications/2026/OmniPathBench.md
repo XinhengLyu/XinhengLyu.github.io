@@ -20,8 +20,5 @@ authors:
   - Linlin Shen
 links:
   Paper: https://arxiv.org/abs/2612.16976
-  # Placeholder (does nothing when clicked). Replace the block with "Code: https://..." when available.
-  Code:
-    url: "javascript:void(0)"
-    target: _self
+  Code: https://github.com/XinhengLyu/OmniPathBench
 ---
