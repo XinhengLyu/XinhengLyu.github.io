@@ -18,11 +18,9 @@ authors:
   - Sen Yang
   - Xiangjian He
   - Linlin Shen
-# Placeholder links (do nothing when clicked). Replace each block with e.g. "Paper: https://..." when available.
 links:
-  Paper:
-    url: "javascript:void(0)"
-    target: _self
+  Paper: https://arxiv.org/abs/2612.16976
+  # Placeholder (does nothing when clicked). Replace the block with "Code: https://..." when available.
   Code:
     url: "javascript:void(0)"
     target: _self
