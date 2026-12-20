@@ -20,4 +20,5 @@ authors:
   - Linlin Shen
 links:
   Paper: https://arxiv.org/abs/2511.16635
+  Code: https://github.com/hotdogisme/SurvAgent
 ---
