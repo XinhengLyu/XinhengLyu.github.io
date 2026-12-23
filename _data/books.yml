@@ -1,0 +1,697 @@
+# Book list for /books. Write each book's details in its own language.
+# Ratings and editions are from Douban (book.douban.com); refresh them by hand when needed.
+intro: >-
+  Ratings are from Douban (豆瓣), as of December 2026.
+categories:
+- name: Humanities & Social Sciences
+  name_zh: 人文社科
+  books:
+  - title: "文化苦旅"
+    author: "余秋雨"
+    publisher: "东方出版中心"
+    year: "2001"
+    rating: 7.8
+    link: https://book.douban.com/subject/1050339/
+    cover: /assets/images/books/1050339.jpg
+  - title: "山居笔记"
+    author: "余秋雨"
+    publisher: "文汇出版社"
+    year: "2002"
+    rating: 7.9
+    link: https://book.douban.com/subject/1001204/
+    cover: /assets/images/books/1001204.jpg
+  - title: "霜冷长河"
+    author: "余秋雨"
+    publisher: "作家出版社"
+    year: "2000"
+    rating: 7.2
+    link: https://book.douban.com/subject/1075495/
+    cover: /assets/images/books/1075495.jpg
+  - title: "千年一叹"
+    author: "余秋雨"
+    publisher: "长江文艺出版社"
+    year: "2012"
+    rating: 8.2
+    link: https://book.douban.com/subject/20383607/
+    cover: /assets/images/books/20383607.jpg
+  - title: "行者无疆"
+    author: "余秋雨"
+    publisher: "华艺出版社"
+    year: "2001"
+    rating: 7.7
+    link: https://book.douban.com/subject/1054889/
+    cover: /assets/images/books/1054889.jpg
+  - title: "何谓文化"
+    author: "余秋雨"
+    publisher: "长江文艺出版社"
+    year: "2012"
+    rating: 7.1
+    link: https://book.douban.com/subject/12032184/
+    cover: /assets/images/books/12032184.jpg
+  - title: "寻觅中华"
+    author: "余秋雨"
+    publisher: "作家出版社"
+    year: "2008"
+    rating: 8.0
+    link: https://book.douban.com/subject/3081744/
+    cover: /assets/images/books/3081744.jpg
+  - title: "摩挲大地"
+    author: "余秋雨"
+    publisher: "作家出版社"
+    year: "2008"
+    rating: 8.2
+    link: https://book.douban.com/subject/3081760/
+    cover: /assets/images/books/3081760.jpg
+  - title: "目送"
+    author: "龙应台"
+    publisher: "生活·读书·新知三联书店"
+    year: "2009"
+    rating: 8.5
+    link: https://book.douban.com/subject/3995526/
+    cover: /assets/images/books/3995526.jpg
+  - title: "孩子你慢慢来"
+    author: "龙应台"
+    publisher: "生活·读书·新知三联书店"
+    year: "2009"
+    rating: 8.7
+    link: https://book.douban.com/subject/4207781/
+    cover: /assets/images/books/4207781.jpg
+  - title: "我们仨"
+    author: "杨绛"
+    publisher: "生活·读书·新知三联书店"
+    year: "2003"
+    rating: 8.8
+    link: https://book.douban.com/subject/1023045/
+    cover: /assets/images/books/1023045.jpg
+  - title: "人间草木"
+    author: "汪曾祺"
+    publisher: "江苏文艺出版社"
+    year: "2005"
+    rating: 9.2
+    link: https://book.douban.com/subject/1253310/
+    cover: /assets/images/books/1253310.jpg
+  - title: "一只特立独行的猪"
+    author: "王小波"
+    publisher: "北方文艺出版社"
+    year: "2006"
+    rating: 8.8
+    link: https://book.douban.com/subject/1767945/
+    cover: /assets/images/books/1767945.jpg
+  - title: "爱你就像爱生命"
+    author: "王小波, 李银河"
+    publisher: "上海锦绣文章出版社"
+    year: "2008"
+    rating: 8.8
+    link: https://book.douban.com/subject/3071717/
+    cover: /assets/images/books/3071717.jpg
+  - title: "绿毛水怪"
+    author: "王小波"
+    publisher: "北京十月文艺出版社"
+    year: "2018"
+    rating: 9.1
+    link: https://book.douban.com/subject/30163860/
+    cover: /assets/images/books/30163860.jpg
+  - title: "倾城之恋"
+    author: "张爱玲"
+    publisher: "花城出版社"
+    year: "1997"
+    rating: 8.5
+    link: https://book.douban.com/subject/1090043/
+    cover: /assets/images/books/1090043.jpg
+  - title: "白鹿原"
+    author: "陈忠实"
+    publisher: "人民文学出版社"
+    year: "2012"
+    rating: 9.2
+    link: https://book.douban.com/subject/10564071/
+    cover: /assets/images/books/10564071.jpg
+  - title: "动荡的日子"
+    author: "范小青"
+    publisher: "山东人民出版社"
+    link: https://book.douban.com/subject/30518545/
+  - title: "记一忘三二"
+    author: "李娟"
+    publisher: "花城出版社"
+    year: "2020"
+    rating: 8.5
+    link: https://book.douban.com/subject/35040904/
+    cover: /assets/images/books/35040904.jpg
+  - title: "苏东坡传"
+    author: "林语堂"
+    translator: "张振玉"
+    publisher: "陕西师范大学出版社"
+    year: "2006"
+    rating: 8.4
+    link: https://book.douban.com/subject/1792668/
+    cover: /assets/images/books/1792668.jpg
+  - title: "林语堂散文"
+    author: "林语堂"
+    publisher: "人民文学出版社"
+    year: "2005"
+    rating: 8.4
+    link: https://book.douban.com/subject/1322445/
+    cover: /assets/images/books/1322445.jpg
+  - title: "浮生六记"
+    author: "(清)沈复"
+    publisher: "人民文学出版社"
+    year: "1999"
+    rating: 8.7
+    link: https://book.douban.com/subject/1088581/
+    cover: /assets/images/books/1088581.jpg
+  - title: "人间词话"
+    author: "王国维"
+    publisher: "上海古籍出版社"
+    year: "1998"
+    rating: 9.1
+    link: https://book.douban.com/subject/1203426/
+    cover: /assets/images/books/1203426.jpg
+  - title: "看见"
+    author: "柴静"
+    publisher: "广西师范大学出版社"
+    year: "2013"
+  - title: "明朝那些事儿（1-9）"
+    author: "当年明月"
+    publisher: "中国海关出版社"
+    year: "2009"
+    rating: 9.2
+    link: https://book.douban.com/subject/3674537/
+    cover: /assets/images/books/3674537.jpg
+  - title: "晓松奇谈"
+    volumes: "全 4 卷"
+    author: "高晓松"
+    publisher: "湖南文艺出版社"
+    year: "2017"
+    rating: 7.9
+    link: https://book.douban.com/subject/26919519/
+    cover: /assets/images/books/26919519.jpg
+  - title: "致我们终将逝去的青春"
+    author: "辛夷坞"
+    publisher: "朝华出版社"
+    year: "2007"
+    rating: 7.8
+    link: https://book.douban.com/subject/2209098/
+    cover: /assets/images/books/2209098.jpg
+  - title: "全世爱"
+    author: "苏小懒"
+    publisher: "长江文艺出版社"
+    year: "2008"
+    rating: 7.8
+    link: https://book.douban.com/subject/3108829/
+    cover: /assets/images/books/3108829.jpg
+  - title: "那些年，我们一起追的女孩"
+    author: "九把刀"
+    publisher: "现代出版社"
+    year: "2012"
+    rating: 8.1
+    link: https://book.douban.com/subject/7564736/
+    cover: /assets/images/books/7564736.jpg
+  - title: "星空"
+    author: "幾米"
+    publisher: "大塊文化"
+    year: "2009"
+    rating: 9.1
+    link: https://book.douban.com/subject/3665874/
+    cover: /assets/images/books/3665874.jpg
+  - title: "席慕蓉诗集"
+    volumes: "全 6 册"
+    author: "席慕蓉"
+    publisher: "作家出版社"
+    year: "2010"
+    rating: 8.6
+    link: https://book.douban.com/subject/5340523/
+    cover: /assets/images/books/5340523.jpg
+  - title: "百年孤独"
+    author: "[哥伦比亚] 加西亚·马尔克斯"
+    translator: "范晔"
+    publisher: "南海出版公司"
+    year: "2011"
+    rating: 9.3
+    link: https://book.douban.com/subject/6082808/
+    cover: /assets/images/books/6082808.jpg
+  - title: "月亮和六便士"
+    author: "[英] 毛姆"
+    translator: "傅惟慈"
+    publisher: "上海译文出版社"
+    year: "2006"
+    rating: 8.9
+    link: https://book.douban.com/subject/1858513/
+    cover: /assets/images/books/1858513.jpg
+  - title: "刀锋"
+    author: "[英] 毛姆"
+    translator: "周煦良"
+    publisher: "上海译文出版社"
+    year: "2007"
+    rating: 9.0
+    link: https://book.douban.com/subject/2035162/
+    cover: /assets/images/books/2035162.jpg
+  - title: "小王子"
+    author: "[法] 安东尼·德·圣-埃克苏佩里"
+    translator: "马振骋"
+    publisher: "人民文学出版社"
+    year: "2003"
+    rating: 9.1
+    link: https://book.douban.com/subject/1084336/
+    cover: /assets/images/books/1084336.jpg
+  - title: "飘"
+    author: "[美] 玛格丽特·米切尔"
+    translator: "李美华"
+    publisher: "译林出版社"
+    year: "2000"
+    rating: 9.3
+    link: https://book.douban.com/subject/1068920/
+    cover: /assets/images/books/1068920.jpg
+  - title: "悲惨世界（上中下）"
+    author: "[法] 雨果"
+    translator: "李丹, 方于"
+    publisher: "人民文学出版社"
+    year: "1992"
+    rating: 9.1
+    link: https://book.douban.com/subject/1205054/
+    cover: /assets/images/books/1205054.jpg
+  - title: "苏菲的世界"
+    author: "[挪威]乔斯坦·贾德"
+    translator: "萧宝森"
+    publisher: "作家出版社"
+    year: "1996"
+    rating: 8.6
+    link: https://book.douban.com/subject/1045818/
+    cover: /assets/images/books/1045818.jpg
+  - title: "挪威的森林"
+    author: "[日] 村上春树"
+    translator: "林少华"
+    publisher: "上海译文出版社"
+    year: "2001"
+    rating: 8.1
+    link: https://book.douban.com/subject/1046265/
+    cover: /assets/images/books/1046265.jpg
+  - title: "与小泽征尔共度的午后音乐时光"
+    author: "小泽征尔, 村上春树"
+    translator: "刘名扬"
+    publisher: "南海出版公司"
+    year: "2013"
+    rating: 8.0
+    link: https://book.douban.com/subject/25829051/
+    cover: /assets/images/books/25829051.jpg
+  - title: "雪国"
+    author: "[日本] 川端康成"
+    translator: "叶渭渠, 唐月梅"
+    publisher: "南海出版公司"
+    year: "2013"
+    rating: 8.1
+    link: https://book.douban.com/subject/24736899/
+    cover: /assets/images/books/24736899.jpg
+  - title: "人间失格"
+    author: "太宰治"
+    translator: "许时嘉"
+    publisher: "吉林出版集团"
+    year: "2009"
+    rating: 8.2
+    link: https://book.douban.com/subject/4011670/
+    cover: /assets/images/books/4011670.jpg
+  - title: "罗生门"
+    author: "[日] 芥川龙之介"
+    translator: "林少华"
+    publisher: "上海译文出版社"
+    year: "2008"
+    rating: 8.7
+    link: https://book.douban.com/subject/3136271/
+    cover: /assets/images/books/3136271.jpg
+  - title: "山月记"
+    author: "[日] 中岛敦"
+    translator: "徐建雄"
+    publisher: "三秦出版社"
+    year: "2018"
+    rating: 8.3
+    link: https://book.douban.com/subject/30394154/
+    cover: /assets/images/books/30394154.jpg
+  - title: "查令十字街84号"
+    author: "[美] 海莲·汉芙"
+    translator: "陈建铭"
+    publisher: "译林出版社"
+    year: "2016"
+    rating: 8.3
+    link: https://book.douban.com/subject/26768309/
+    cover: /assets/images/books/26768309.jpg
+  - title: "瓦尔登湖"
+    author: "[美] 梭罗"
+    translator: "徐迟"
+    publisher: "上海译文出版社"
+    year: "2006"
+    rating: 8.4
+    link: https://book.douban.com/subject/1865089/
+    cover: /assets/images/books/1865089.jpg
+  - title: "秘密花园"
+    author: "[美]F.H.伯内特"
+    translator: "李文俊"
+    publisher: "译林出版社"
+    year: "2007"
+    rating: 8.9
+    link: https://book.douban.com/subject/2349930/
+    cover: /assets/images/books/2349930.jpg
+  - title: "金银岛"
+    author: "[英] 斯蒂文森"
+    translator: "荣如德"
+    publisher: "上海译文出版社"
+    year: "2024"
+    rating: 7.8
+    link: https://book.douban.com/subject/36714938/
+    cover: /assets/images/books/36714938.jpg
+  - title: "福尔摩斯探案全集"
+    author: "[英] 阿·柯南道尔"
+    translator: "丁钟华 等"
+    publisher: "群众出版社"
+    year: "1981"
+    rating: 9.3
+    link: https://book.douban.com/subject/1040211/
+    cover: /assets/images/books/1040211.jpg
+  - title: "撒哈拉的玫瑰"
+    author: "[英] 莎拉•查利斯"
+    translator: "刘丽洁"
+    publisher: "湖南文艺出版社"
+    year: "2013"
+    rating: 6.7
+    link: https://book.douban.com/subject/21964954/
+    cover: /assets/images/books/21964954.jpg
+  - title: "西西弗神话"
+    author: "[法] 阿尔贝·加缪"
+    translator: "沈志明"
+    publisher: "上海译文出版社"
+    year: "2013"
+    rating: 8.7
+    link: https://book.douban.com/subject/24257403/
+    cover: /assets/images/books/24257403.jpg
+  - title: "安德的游戏·三部曲"
+    author: "[美] 奥森·斯科特·卡德"
+    translator: "李毅 等"
+    publisher: "浙江文艺出版社"
+    year: "2016"
+    rating: 8.7
+    link: https://book.douban.com/subject/26779789/
+    cover: /assets/images/books/26779789.jpg
+  - title: "饥饿游戏"
+    volumes: "三部曲"
+    author: "[美]苏珊·柯林斯"
+    translator: "耿芳"
+    publisher: "作家出版社"
+    year: "2010"
+    rating: 7.7
+    link: https://book.douban.com/subject/4164096/
+    cover: /assets/images/books/4164096.jpg
+  - title: "乌合之众"
+    author: "[法] 古斯塔夫·勒庞"
+    translator: "冯克利"
+    publisher: "中央编译出版社"
+    year: "2005"
+    rating: 8.1
+    link: https://book.douban.com/subject/1012611/
+    cover: /assets/images/books/1012611.jpg
+  - title: "态度改变与社会影响"
+    author: "[美] 菲利普·津巴多, [美] 迈克尔·利佩"
+    translator: "邓羽 等"
+    publisher: "人民邮电出版社"
+    year: "2007"
+    rating: 9.1
+    link: https://book.douban.com/subject/2328178/
+    cover: /assets/images/books/2328178.jpg
+  - title: "圆圈正义"
+    author: "罗翔"
+    publisher: "中国法制出版社"
+    year: "2019"
+    rating: 8.1
+    link: https://book.douban.com/subject/34815132/
+    cover: /assets/images/books/34815132.jpg
+  - title: "大英博物馆"
+    author: "[英] 詹姆斯·汉密尔顿"
+    translator: "王兢"
+    publisher: "北京燕山出版社"
+    year: "2020"
+    rating: 7.2
+    link: https://book.douban.com/subject/34942373/
+    cover: /assets/images/books/34942373.jpg
+  - title: "建筑家安藤忠雄"
+    author: "[日] 安藤忠雄"
+    translator: "龙国英"
+    publisher: "中信出版社"
+    year: "2011"
+    rating: 8.9
+    link: https://book.douban.com/subject/5408858/
+    cover: /assets/images/books/5408858.jpg
+  - title: "女士品茶"
+    author: "David Salsburg"
+    translator: "邱东 等"
+    publisher: "中国统计出版社"
+    year: "2004"
+    rating: 8.3
+    link: https://book.douban.com/subject/1626392/
+    cover: /assets/images/books/1626392.jpg
+  - title: "从一到无穷大"
+    author: "[美] G. 伽莫夫"
+    translator: "暴永宁 译, 吴伯泽 校"
+    publisher: "科学出版社"
+    year: "2002"
+    rating: 9.1
+    link: https://book.douban.com/subject/1102715/
+    cover: /assets/images/books/1102715.jpg
+  - title: "掌控习惯"
+    author: "[美] 詹姆斯·克利尔"
+    translator: "迩东晨"
+    publisher: "北京联合出版公司"
+    year: "2019"
+    rating: 8.8
+    link: https://book.douban.com/subject/34326931/
+    cover: /assets/images/books/34326931.jpg
+  - title: "六度人脉"
+    author: "李维文"
+    publisher: "湖南文艺出版社"
+    year: "2012"
+    rating: 6.6
+    link: https://book.douban.com/subject/10731681/
+    cover: /assets/images/books/10731681.jpg
+  - title: "蔡康永的说话之道"
+    author: "蔡康永 著, 熊宝 插图"
+    publisher: "沈阳出版社"
+    year: "2010"
+    rating: 7.1
+    link: https://book.douban.com/subject/5317075/
+    cover: /assets/images/books/5317075.jpg
+  - title: "蔡康永的情商课"
+    author: "蔡康永"
+    publisher: "湖南文艺出版社"
+    year: "2018"
+    rating: 6.9
+    link: https://book.douban.com/subject/30371583/
+    cover: /assets/images/books/30371583.jpg
+  - title: "所谓情商高，就是会说话"
+    author: "佐佐木圭一"
+    translator: "程亮"
+    publisher: "北京联合出版公司"
+    year: "2016"
+    rating: 6.5
+    link: https://book.douban.com/subject/26865749/
+    cover: /assets/images/books/26865749.jpg
+- name: Computer Science
+  name_zh: 计算机
+  books:
+  - title: "算法导论（原书第3版）"
+    author: "Thomas H.Cormen, Charles E.Leiserson 等"
+    translator: "殷建平 等"
+    publisher: "机械工业出版社"
+    year: "2012"
+    rating: 9.3
+    link: https://book.douban.com/subject/20432061/
+    cover: /assets/images/books/20432061.jpg
+  - title: "算法基础"
+    author: "[美] 托马斯 H.科尔曼（Thomas H.Cormen）"
+    translator: "王宏志"
+    publisher: "机械工业出版社"
+    year: "2015"
+    rating: 8.1
+    link: https://book.douban.com/subject/26696971/
+    cover: /assets/images/books/26696971.jpg
+  - title: "深入理解计算机系统 (第3版)"
+    author: "Randal E. Bryant, David O&#39;Hallaron"
+    translator: "龚奕利, 贺莲"
+    publisher: "机械工业出版社"
+    year: "2016"
+    rating: 9.7
+    link: https://book.douban.com/subject/26912767/
+    cover: /assets/images/books/26912767.jpg
+  - title: "C程序设计语言"
+    author: "[美] Brian W. Kernighan, [美] Dennis M. Ritchie"
+    translator: "徐宝文 等"
+    publisher: "机械工业出版社"
+    year: "2004"
+    rating: 9.4
+    link: https://book.douban.com/subject/1139336/
+    cover: /assets/images/books/1139336.jpg
+  - title: "C语言程序设计：现代方法（第2版）"
+    author: "[美] K. N. King"
+    translator: "吕秀锋, 黄倩"
+    publisher: "人民邮电出版社"
+    year: "2010"
+    rating: 9.4
+    link: https://book.douban.com/subject/4279678/
+    cover: /assets/images/books/4279678.jpg
+  - title: "C和指针"
+    author: "[美] Kenneth A. Reek"
+    translator: "徐波"
+    publisher: "人民邮电出版社"
+    year: "2008"
+    rating: 9.1
+    link: https://book.douban.com/subject/3012360/
+    cover: /assets/images/books/3012360.jpg
+  - title: "鸟哥的Linux私房菜"
+    author: "鸟哥"
+    publisher: "人民邮电出版社"
+    year: "2010"
+    rating: 9.0
+    link: https://book.douban.com/subject/4889838/
+    cover: /assets/images/books/4889838.jpg
+  - title: "程序员修炼之道"
+    author: "Andrew Hunt, David Thomas"
+    translator: "马维达"
+    publisher: "电子工业出版社"
+    year: "2005"
+    rating: 8.7
+    link: https://book.douban.com/subject/1152111/
+    cover: /assets/images/books/1152111.jpg
+  - title: "剑指Offer"
+    author: "何海涛"
+    publisher: "电子工业出版社"
+    year: "2012"
+    rating: 8.3
+    link: https://book.douban.com/subject/6966465/
+    cover: /assets/images/books/6966465.jpg
+  - title: "深入理解Java7"
+    author: "成富"
+    publisher: "机械工业出版社"
+    year: "2012"
+    rating: 7.0
+    link: https://book.douban.com/subject/10734875/
+    cover: /assets/images/books/10734875.jpg
+  - title: "Spring实战（第4版）"
+    author: "Craig Walls 沃尔斯"
+    translator: "张卫滨"
+    publisher: "人民邮电出版社"
+    year: "2016"
+    rating: 8.1
+    link: https://book.douban.com/subject/26767354/
+    cover: /assets/images/books/26767354.jpg
+  - title: "Spring Boot实战"
+    author: "[美]克雷格·沃斯"
+    translator: "丁雪丰"
+    publisher: "人民邮电出版社"
+    year: "2016"
+    rating: 6.7
+    link: https://book.douban.com/subject/26857423/
+    cover: /assets/images/books/26857423.jpg
+  - title: "深入浅出Node.js"
+    author: "朴灵"
+    publisher: "人民邮电出版社"
+    year: "2013"
+    rating: 8.5
+    link: https://book.douban.com/subject/25768396/
+    cover: /assets/images/books/25768396.jpg
+  - title: "Python编程快速上手"
+    author: "[美] Al Sweigart"
+    translator: "王海鹏"
+    publisher: "人民邮电出版社"
+    year: "2016"
+    rating: 8.8
+    link: https://book.douban.com/subject/26836700/
+    cover: /assets/images/books/26836700.jpg
+  - title: "Python数据分析与应用"
+    author: "黄红梅, 张良均"
+    publisher: "人民邮电出版社"
+    year: "2018"
+    rating: 6.9
+    link: https://book.douban.com/subject/30204083/
+    cover: /assets/images/books/30204083.jpg
+  - title: "精通Python爬虫框架Scrapy"
+    author: "[美]迪米特里奥斯 考奇斯-劳卡斯"
+    translator: "李斌"
+    publisher: "人民邮电出版社"
+    year: "2018"
+    rating: 6.2
+    link: https://book.douban.com/subject/30150912/
+    cover: /assets/images/books/30150912.jpg
+  - title: "机器学习"
+    author: "周志华"
+    publisher: "清华大学出版社"
+    year: "2016"
+    rating: 8.6
+    link: https://book.douban.com/subject/26708119/
+    cover: /assets/images/books/26708119.jpg
+  - title: "统计学习方法 (第2版)"
+    author: "李航"
+    publisher: "清华大学出版社"
+    year: "2019"
+    rating: 9.3
+    link: https://book.douban.com/subject/33437381/
+    cover: /assets/images/books/33437381.jpg
+  - title: "机器学习理论导引"
+    author: "周志华, 王魏 等"
+    publisher: "机械工业出版社"
+    year: "2020"
+    rating: 8.5
+    link: https://book.douban.com/subject/35074844/
+    cover: /assets/images/books/35074844.jpg
+  - title: "Tensorflow：实战Google深度学习框架"
+    author: "郑泽宇, 顾思宇"
+    publisher: "电子工业出版社"
+    year: "2017"
+    rating: 7.6
+    link: https://book.douban.com/subject/26976457/
+    cover: /assets/images/books/26976457.jpg
+  - title: "TensorFlow机器学习项目实战"
+    author: "【阿根廷】Rodolfo Bonnin"
+    translator: "姚鹏鹏"
+    publisher: "人民邮电出版社"
+    year: "2017"
+    rating: 5.5
+    link: https://book.douban.com/subject/27187200/
+    cover: /assets/images/books/27187200.jpg
+  - title: "码农翻身"
+    author: "刘欣"
+    publisher: "电子工业出版社"
+    year: "2018"
+    rating: 8.6
+    link: https://book.douban.com/subject/30231515/
+    cover: /assets/images/books/30231515.jpg
+  - title: "区块链基础知识25讲"
+    author: "[英] 丹尼尔·德雷舍(Daniel Drescher)"
+    translator: "马丹 等"
+    publisher: "人民邮电出版社"
+    year: "2018"
+    rating: 7.8
+    link: https://book.douban.com/subject/30385037/
+    cover: /assets/images/books/30385037.jpg
+  - title: "浪潮之巅"
+    author: "吴军"
+    publisher: "电子工业出版社"
+    year: "2011"
+    rating: 9.0
+    link: https://book.douban.com/subject/6709783/
+    cover: /assets/images/books/6709783.jpg
+  - title: "数学之美"
+    author: "吴军"
+    publisher: "人民邮电出版社"
+    year: "2012"
+    rating: 8.7
+    link: https://book.douban.com/subject/10750155/
+    cover: /assets/images/books/10750155.jpg
+  - title: "统计之美"
+    author: "李舰, 海恩"
+    publisher: "电子工业出版社"
+    year: "2019"
+    rating: 6.7
+    link: https://book.douban.com/subject/30490203/
+    cover: /assets/images/books/30490203.jpg
+  - title: "大数据时代"
+    author: "[英] 维克托•迈尔•舍恩伯格（Viktor Mayer-Schönberger）"
+    translator: "周涛"
+    publisher: "浙江人民出版社"
+    year: "2012"
+    rating: 7.5
+    link: https://book.douban.com/subject/20429677/
+    cover: /assets/images/books/20429677.jpg
