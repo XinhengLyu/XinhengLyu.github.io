@@ -1,0 +1,7 @@
+<div class="bg-white shadow-sm rounded-xl book-list">
+    <div class="row no-gutters">
+        {% for book in include.books %}
+        {% include widgets/book_item.html book=book %}
+        {% endfor %}
+    </div>
+</div>

@@ -32,6 +32,15 @@ short_bio: >-
     in Yang Lin's Laboratory. I received my M.Sc. degree in Data Science from the <a href="https://www.gla.ac.uk/" target="_blank">University of Glasgow</a> 
     and my B.Eng. degree in Computer Science and Technology from <a href="http://www.qfnu.edu.cn/" target="_blank">Qufu Normal University</a>.
   </p>
+  <p>
+    I am open to research collaborations. If you are interested in working together, please feel free to contact me by email.
+  </p>
+
+# Shown in its own card under the profile. quote_source may contain HTML (e.g. <em> for a book title).
+quote: >-
+  In the midst of winter, I found there was, within me, an invincible summer.
+quote_source: >-
+  Albert Camus, <em>Return to Tipasa</em>
 
 portrait_url: /assets/images/photos/WechatIMG873.png
 portrait_caption: >-

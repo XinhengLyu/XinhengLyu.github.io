@@ -1,0 +1,36 @@
+{% assign book = include.book %}
+<div class="col-lg-6 book-item">
+    <div class="media p-3">
+        {% if book.cover %}
+        <img src="{{ book.cover | relative_url }}" alt="{{ book.title }}" class="book-cover" loading="lazy">
+        {% else %}
+        <div class="book-cover book-cover-empty"><i class="fas fa-book"></i></div>
+        {% endif %}
+        <div class="media-body">
+            <div class="book-title">
+                {% if book.link %}<a href="{{ book.link }}" target="_blank">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}
+                {% if book.volumes %}<span class="small text-muted">（{{ book.volumes }}）</span>{% endif %}
+            </div>
+            {% if book.rating %}
+            {% assign n = book.rating | round %}
+            {% assign n_full = n | divided_by: 2 %}
+            {% assign n_half = n | modulo: 2 %}
+            {% assign n_empty = 5 | minus: n_full | minus: n_half %}
+            <div class="book-rating small">
+                <span class="book-stars">
+                    {%- for i in (1..n_full) %}<i class="fas fa-star"></i>{% endfor -%}
+                    {%- if n_half == 1 %}<i class="fas fa-star-half-stroke"></i>{% endif -%}
+                    {%- if n_empty > 0 %}{% for i in (1..n_empty) %}<i class="far fa-star"></i>{% endfor %}{% endif -%}
+                </span>
+                <span class="book-score">{{ book.rating }}</span>
+            </div>
+            {% endif %}
+            <div class="small text-muted">
+                {{ book.author }}{% if book.translator %} / {{ book.translator }} 译{% endif %}{% if book.publisher %} / {{ book.publisher }}{% endif %}{% if book.year %} / {{ book.year }}{% endif %}
+            </div>
+            {% if book.comment %}
+            <div class="mt-1 small">{{ book.comment }}</div>
+            {% endif %}
+        </div>
+    </div>
+</div>

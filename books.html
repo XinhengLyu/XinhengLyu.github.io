@@ -1,0 +1,48 @@
+---
+layout: default
+title : Books
+navbar_title: Books
+body_attr: >-
+  data-spy="scroll" data-target="#navbar-books" data-offset="100"
+---
+
+{% comment %}
+  Book list, grouped by category and, optionally, by section within a category.
+  Titles show the English name only (name_zh is kept in the data for reference).
+  Each book is rendered by widgets/book_item.html.
+  Write each book's details in its own language. The content is in _data/books.yml and the
+  .book-* rules are in assets/css/global.css. Covers go in assets/images/books/.
+  Stars follow Douban's rounding: a 10-point rating rounded to an integer, in half stars.
+{% endcomment %}
+{% assign categories = site.data.books.categories %}
+
+<div class="row">
+    <div class="col-12 col-lg-10">
+        {% if site.data.books.quote %}
+        {% include widgets/quote_card.html quote=site.data.books.quote source=site.data.books.quote_source lang="zh" %}
+        {% endif %}
+
+        {% for group in categories %}
+        <h2 class="pt-4" id="books-{{ forloop.index }}">{{ group.name }}</h2>
+        {% if group.note %}
+        <p class="small text-muted mb-2">{{ group.note }}</p>
+        {% endif %}
+        {% if group.sections %}
+        {% for sec in group.sections %}
+        <h4 class="pt-3 mb-2 font-weight-normal" id="books-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ sec.name }}</h4>
+        {% include widgets/book_list.html books=sec.books %}
+        {% endfor %}
+        {% else %}
+        {% include widgets/book_list.html books=group.books %}
+        {% endif %}
+        {% endfor %}
+    </div>
+
+    <div class="col-2 d-none d-lg-block">
+        <div id="navbar-books" class="nav nav-pills flex-column sticky-top" style="top: 80px">
+            {% for group in categories %}
+            <a class="nav-link d-block" href="#books-{{ forloop.index }}">{{ group.name }}</a>
+            {% endfor %}
+        </div>
+    </div>
+</div>

@@ -1,0 +1,21 @@
+{% comment %}
+  A quote in a card of its own: include.quote / include.source, or the quote in _data/profile.yml.
+  Pass lang="zh" for a Chinese quote. The source line starts where the quote line ends, like a
+  step; on narrow screens it drops under the quote, right-aligned. Styles: .quote-* in global.css.
+{% endcomment %}
+{% assign quote = include.quote | default: site.data.profile.quote %}
+{% assign quote_source = include.source | default: site.data.profile.quote_source %}
+<div class="row mt-3">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body px-4 py-3 text-center">
+                <blockquote class="quote-block mb-0"{% if include.lang %} lang="{{ include.lang }}"{% endif %}>
+                    <p class="quote-text">{{ quote }}</p>
+                    {% if quote_source %}
+                    <footer class="quote-source">— {{ quote_source }}</footer>
+                    {% endif %}
+                </blockquote>
+            </div>
+        </div>
+    </div>
+</div>
